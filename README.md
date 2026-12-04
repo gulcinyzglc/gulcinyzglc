@@ -1,88 +1,150 @@
 
+<!-- HEADER -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:30283E,100:756185&height=180&text=Gülçin%20Yüzgüleç&fontSize=42&fontColor=F5F0FF&fontAlignY=40&desc=Computer%20Engineering%20Student&descSize=16&descAlignY=65" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:25342E,100:526B58&text=Gülçin%20Yüzgüleç&fontSize=44&fontColor=DBE7D9&fontAlignY=38&desc=Computer%20Engineering%20Student&descSize=17&descAlignY=62" width="100%" />
 </p>
 
 <p align="center">
-  Data Science · Machine Learning · Software Development
+  <b>Artificial Intelligence · Machine Learning · Software Engineering</b>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gulcinyuzgulec/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.kaggle.com/gulcinyzglc">Kaggle</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:gulcinyzglc65@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/gulcinyuzgulec/">
+    <img src="https://img.shields.io/badge/LinkedIn-526B58?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.kaggle.com/gulcinyzglc">
+    <img src="https://img.shields.io/badge/Kaggle-526B58?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" />
+  </a>
+  <a href="mailto:gulcinyzglc65@gmail.com">
+    <img src="https://img.shields.io/badge/Email-526B58?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-## About me
+<br>
 
-I'm a final-year Computer Engineering student at Istanbul Arel University with an interest in data science, machine learning, and software development.
+## 01 / A little about me
 
-I enjoy working with data, exploring new technologies, and building practical applications. Through academic projects and internship experience, I have had the opportunity to work on both data-driven solutions and software systems.
+I'm a final-year Computer Engineering student at Istanbul Arel University, based in Istanbul, Türkiye.
 
-## Experience
+My interests lie at the intersection of artificial intelligence and software engineering. I enjoy developing machine learning models, improving their performance, and understanding how they can be integrated into functional software systems.
 
-During my internship, I worked on a username moderation service that combines rule-based methods with machine learning.
+What I enjoy most about engineering is turning an idea into something that actually works — from designing the underlying architecture to building and refining the final application.
 
-This experience allowed me to develop practical skills in:
+I'm particularly interested in exploring both the intelligence behind a system and the engineering that makes it work.
 
-- Backend development and REST API design
-- Database integration with MongoDB
-- Data preprocessing and text normalization
-- Machine learning integration and model evaluation
-- Automated model retraining
-- API testing and debugging
+## 02 / Industry experience
 
-I also gained experience in frontend development and backend API integration through a push notification management project.
+### Backend Development & Machine Learning
 
-## Languages & technologies
+During my software development internship, I developed a username moderation service that combines rule-based filtering with machine learning.
 
-**Programming Languages**
+My responsibilities and technical experience included:
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,r,cpp" />
+- Designing and developing REST APIs using Node.js and Express.js.
+- Implementing text normalization and rule-based moderation mechanisms.
+- Integrating MongoDB for data storage and management.
+- Integrating machine learning models using TensorFlow.js.
+- Evaluating model performance and moderation accuracy.
+- Developing automated model retraining workflows.
+- Performing API testing, debugging, and validation using Postman.
 
-**Data Science & Machine Learning**
+**Technologies used**
 
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,js,mongodb,tensorflow,postman,git&theme=dark" />
 
-`Pandas` `NumPy` `Matplotlib` `TensorFlow.js`
+### Frontend Development & API Integration
 
-**Web & Backend Development**
+I also contributed to the development of a push notification management platform, focusing on frontend development and communication with backend services.
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,nextjs,html,css,tailwind" />
+- Developing application interfaces using Next.js and TypeScript.
+- Integrating REST API endpoints into frontend workflows.
+- Working with authentication, user management, and notification interfaces.
+- Building responsive interfaces using Tailwind CSS.
 
-`REST APIs` `JSON`
+**Technologies used**
 
-**Databases**
+<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,html,css,git&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=mongodb" />
+## 03 / Technical interests
 
-`SQL` `Microsoft SQL Server`
+| Area | What interests me |
+| :--- | :--- |
+| Artificial Intelligence | Developing intelligent systems and exploring practical AI applications. |
+| Machine Learning | Model development, training, evaluation, and performance optimization. |
+| Backend Development | API design, database integration, and application architecture. |
+| Software Engineering | Object-oriented design, design patterns, testing, and maintainable software. |
+| Full Stack Development | Connecting frontend interfaces with backend services to build complete applications. |
 
-**Development & Testing Tools**
+## 04 / My technical toolkit
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea,pycharm,maven" />
+Technologies I have worked with through academic projects, internship experience, and independent learning.
 
-`JUnit 5` `Visual Paradigm`
+### Programming Languages
 
-## Selected projects
+<img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" />
 
-| Project | Description |
-|---|---|
-| **EndoXAI** | A collaborative research project combining laparoscopic image classification with transcriptomic analysis. My contribution focuses on gene expression analysis and biological pathway integration. |
-| [**Butterfly Image Classification**](https://github.com/gulcinyzglc/Butterfly-Classification-CNN) | Image classification using convolutional neural networks and hyperparameter optimization. |
-| [**Stress Level Prediction**](https://github.com/gulcinyzglc/Predicting-Stress-Level-Machine-Learning) | Machine learning-based analysis of stress levels using sleep and lifestyle data. |
-| [**Digital Market Database**](https://github.com/gulcinyzglc/DigitalMarketDB-SQL-bitirme-projesi) | Relational database design and SQL-based data management. |
+`Python` · `Java` · `JavaScript` · `TypeScript` · `SQL`
 
-## Currently exploring
+### Artificial Intelligence & Machine Learning
 
-- Explainable AI and applied machine learning
-- Data analysis and predictive modeling
-- Recommender systems
-- Computational biology and bioinformatics
-- Software architecture and development practices
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+
+`PyTorch` · `TensorFlow` · `Keras` · `TensorFlow.js` · `Scikit-learn`
+
+### Data Analysis & Computer Vision
+
+<img src="https://skillicons.dev/icons?i=opencv&theme=dark" />
+<img src="https://img.shields.io/badge/Pandas-25342E?style=flat-square&logo=pandas&logoColor=DBE7D9" />
+<img src="https://img.shields.io/badge/NumPy-25342E?style=flat-square&logo=numpy&logoColor=DBE7D9" />
+<img src="https://img.shields.io/badge/Matplotlib-25342E?style=flat-square&logoColor=DBE7D9" />
+
+### Backend & Frontend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nextjs,html,css,tailwind&theme=dark" />
+
+`REST APIs` · `JSON` · `API Integration`
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" />
+<img src="https://img.shields.io/badge/Microsoft_SQL_Server-25342E?style=flat-square&logoColor=DBE7D9" />
+
+`Relational Databases` · `NoSQL` · `Database Design`
+
+### Development & Testing Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,maven,vscode,idea,pycharm&theme=dark" />
+
+`JUnit 5` · `Unit Testing` · `Visual Paradigm`
+
+### Basic Familiarity
+
+<img src="https://skillicons.dev/icons?i=cpp,react,docker&theme=dark" />
+
+## 05 / Looking ahead
+
+I'm continuing to explore the intersection of artificial intelligence and software development, with a particular interest in:
+
+- Developing and improving machine learning models.
+- Integrating AI into practical software applications.
+- Designing backend systems and application architectures.
+- Building end-to-end software solutions.
+- Improving software quality through testing and engineering practices.
+
+## 06 / GitHub activity
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30283E,100:756185&height=80&section=footer" width="100%" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=gulcinyzglc&show_icons=true&hide_border=true&bg_color=00000000&title_color=8CA796&text_color=8CA796&icon_color=526B58" alt="GitHub statistics" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gulcinyzglc&layout=compact&hide_border=true&bg_color=00000000&title_color=8CA796&text_color=8CA796" alt="Most used languages" />
+</p>
+
+<br>
+
+<p align="center">
+  <i>From an idea to a working system.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:25342E,100:526B58" width="100%" />
 </p>
